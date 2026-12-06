@@ -15,7 +15,7 @@ delivered separately, outside this repository.
 ```bash
 npm install          # once, after cloning
 npm run dev          # local preview at http://localhost:5173
-npm run build        # production build + prerender of all 26 pages
+npm run build        # production build + prerender of all 28 pages
 npm run lint         # code checks
 npm run images       # regenerate photo sizes after adding to src/assets/photos
 npm run test:worker  # contact form / newsletter backend tests

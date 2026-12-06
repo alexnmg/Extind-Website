@@ -22,8 +22,9 @@ export const SITE = {
   locale: 'ro_RO',
 }
 
-/* Nine images cover fourteen routes — /faq, /privacy and /cookies share the
- * home image, /contact and /book-a-visit share the visit one. Filenames are
+/* Nine images cover fifteen routes — /faq, /privacy and /cookies share the
+ * home image, /contact and /book-a-visit share the visit one, /partners the
+ * about one. Filenames are
  * versioned: every platform caches scrapes by image URL, so a new name is a
  * guaranteed cache bust with no debugger round-trip. */
 const og = (key) => `/og/extind-${key}-v1.jpg`
@@ -108,6 +109,17 @@ export const ROUTES = {
     },
     image: og('events'),
     imageAlt: { ro: 'Spațiul de evenimente din EXTIND Lounge', en: 'The event space in EXTIND Lounge' },
+  },
+  /* Shares the about image, like /faq shares the home one. */
+  '/partners': {
+    title: { ro: 'Parteneri — Extind', en: 'Partners — Extind' },
+    ogTitle: { ro: 'Partenerii EXTIND din Iași', en: 'EXTIND partners in Iași' },
+    description: {
+      ro: 'Firmele din Iași cu care colaborează EXTIND și pe care le recomandăm membrilor noștri, printre care Kontto, contabilitate cu experți CECCAR.',
+      en: 'The Iași companies EXTIND works with and recommends to its members, including Kontto, accounting with CECCAR expert accountants.',
+    },
+    image: og('about'),
+    imageAlt: { ro: 'Recepția EXTIND cu logoul pe perete', en: 'The EXTIND reception with the logo on the wall' },
   },
   '/contact': {
     title: { ro: 'Contact — Extind', en: 'Contact — Extind' },

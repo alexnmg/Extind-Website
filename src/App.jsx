@@ -14,6 +14,7 @@ import ConferenceRooms from './pages/ConferenceRooms'
 import VistaLounge from './pages/VistaLounge'
 import Events from './pages/Events'
 import EventDetail from './pages/EventDetail'
+import Partners from './pages/Partners'
 // Magazine + BlogPost are hidden for now — imports commented out with their routes so the
 // unused-import lint stays quiet. Restore both lines when the magazine goes live.
 // import Magazine from './pages/Magazine'
@@ -76,6 +77,7 @@ const PAGES = [
   { path: '/vista-lounge', element: <VistaLounge /> },
   { path: '/events', element: <Events /> },
   { path: '/events/:slug', element: <EventDetail /> },
+  { path: '/partners', element: <Partners /> },
   /* Extind Magazine is hidden for now at the client's request (Sept 2026) — the pages and
      content are kept intact. Re-enable by restoring these two entries and the navbar entry
      in Navbar.jsx, plus the magazine block on the Vista Lounge page. */

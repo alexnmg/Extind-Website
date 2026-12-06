@@ -17,6 +17,7 @@ const T = {
     ],
     companyTitle: 'Company',
     companyLinks: [
+      { label: 'Partners', to: '/partners' },
       { label: 'FAQ', to: '/faq' },
       { label: 'Contact', to: '/contact' },
     ],
@@ -48,6 +49,7 @@ const T = {
     ],
     companyTitle: 'Companie',
     companyLinks: [
+      { label: 'Parteneri', to: '/partners' },
       { label: 'Întrebări frecvente', to: '/faq' },
       { label: 'Contact', to: '/contact' },
     ],

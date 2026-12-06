@@ -23,8 +23,8 @@ otherwise; if a request conflicts with it, explain the conflict and ask.
 
 React 19 + Vite, served by a Cloudflare Worker (`wrangler.jsonc`). Pushes to
 `main` deploy automatically through Cloudflare Workers Builds. Every route is
-**prerendered at build time** into real HTML (`scripts/build-seo.mjs`), 26
-pages: 13 in Romanian at `/…` and the same 13 in English at `/en/…`.
+**prerendered at build time** into real HTML (`scripts/build-seo.mjs`), 28
+pages: 14 in Romanian at `/…` and the same 14 in English at `/en/…`.
 
 Preview locally with `npm run dev` → http://localhost:5173 (Romanian) and
 http://localhost:5173/en (English). The preview configuration is in

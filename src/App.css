@@ -131,6 +131,7 @@
   }
 }
 
+
 /* ---------- Language switcher ----------
    Shows the active language; clicking flips to the other. The visible label is
    the state, so the action lives in a tooltip fed by [data-tip]. */
@@ -4267,6 +4268,321 @@ textarea.field__input {
   .lounge-intro__body {
     padding: 24px;
   }
+}
+
+/* ---------- Partners (/partners) ----------
+   Its own layout, in the site's language: white cards on the cream page,
+   the info pills' hairline border and hover lift, their cream icon disc, the
+   Events page's dashed "nothing yet" card for the open slot, and the usual
+   eyebrow / title / serif text. */
+/* The page's introduction reads a little wider than the usual 600px. */
+.partners-intro .section-header__desc {
+  max-width: 780px;
+}
+
+.partners-strip {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 300px));
+  justify-content: center;
+  gap: 24px;
+}
+
+.partners-strip__item {
+  height: 100%;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 32px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+.partners-strip__item img {
+  display: block;
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+}
+
+.partners-strip__item--open {
+  gap: 10px;
+  border: 1.5px dashed var(--border);
+}
+
+.partners-strip__label {
+  font-size: var(--fs-12);
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.partners-strip__label--accent {
+  color: var(--accent);
+}
+
+.partners-strip__title {
+  font-size: var(--fs-20);
+  font-weight: 700;
+  line-height: var(--lh-heading);
+  color: var(--text-primary);
+}
+
+.partners-strip__cta {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+@media (hover: hover) {
+  .partners-strip__item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(31, 35, 38, 0.06);
+    border-color: transparent;
+  }
+}
+
+.partner-profile {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 48px;
+  background: var(--surface);
+  border-radius: var(--radius-2xl);
+}
+
+.partner-profile__head {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 40px;
+}
+
+.partner-profile__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  padding: 28px;
+  background: var(--background);
+  border-radius: var(--radius-xl);
+}
+
+.partner-profile__logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.partner-profile__intro,
+.partner-profile__block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.partner-profile__eyebrow {
+  font-size: var(--fs-12);
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.partner-profile__name {
+  font-size: var(--fs-40);
+  font-weight: 700;
+  line-height: var(--lh-heading);
+  color: var(--text-primary);
+}
+
+.partner-profile__lede {
+  font-family: var(--font-serif);
+  font-size: var(--fs-16);
+  line-height: 1.55;
+  color: var(--text-secondary);
+  max-width: 60ch;
+}
+
+.partner-profile__visit {
+  align-self: center;
+}
+
+.partner-profile__about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border);
+}
+
+.partner-profile__heading {
+  font-size: var(--fs-24);
+  font-weight: 700;
+  line-height: var(--lh-heading);
+  color: var(--text-primary);
+}
+
+.partner-profile__text {
+  font-family: var(--font-serif);
+  font-size: var(--fs-14);
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.partner-profile__facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 40px;
+}
+
+.partner-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.partner-fact__body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.partner-fact__title {
+  font-size: var(--fs-16);
+  font-weight: 700;
+  line-height: var(--lh-heading);
+  color: var(--text-primary);
+}
+
+.partner-fact__text {
+  font-family: var(--font-serif);
+  font-size: var(--fs-12);
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.partner-profile__services {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  align-items: start;
+  gap: 48px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border);
+}
+
+.partner-profile__chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.partner-profile__chips li {
+  padding: 10px 16px;
+  font-family: var(--font-serif);
+  font-size: var(--fs-12);
+  color: var(--text-primary);
+  background: var(--background);
+  border-radius: var(--radius-full);
+}
+
+@media (max-width: 1024px) {
+  .partner-profile__head {
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+  .partner-profile__visit {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .partner-profile__facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .partner-profile__services {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 700px) {
+  /* Side by side on a phone, smaller: the logo shows again right below, in the profile. */
+  .partners-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .partners-strip__item {
+    min-height: 150px;
+    gap: 12px;
+    padding: 20px 16px;
+  }
+  .partners-strip__item--open {
+    gap: 6px;
+  }
+  .partners-strip__item img {
+    max-width: 130px;
+  }
+  .partners-strip__title {
+    font-size: var(--fs-16);
+  }
+  .partner-profile {
+    gap: 32px;
+    padding: 24px;
+  }
+  .partner-profile__head {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .partner-profile__logo {
+    aspect-ratio: auto;
+    padding: 32px 24px;
+  }
+  .partner-profile__logo img {
+    max-width: 220px;
+  }
+  .partner-profile__visit {
+    grid-column: auto;
+  }
+  .partner-profile__name {
+    font-size: var(--fs-32);
+  }
+  .partner-profile__about {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 32px;
+  }
+  .partner-profile__facts {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .partner-profile__services {
+    padding-top: 32px;
+  }
+}
+
+/* On tablets and phones .section loses its top padding (the section headers
+   carry the spacing there); these sections have no header, so they keep the
+   site's rhythm themselves: the .page gap, 20px on tablets, 16px on phones. */
+@media (max-width: 1024px) {
+  .section.partners-section { padding-top: 20px; }
+}
+@media (max-width: 600px) {
+  .section.partners-section { padding-top: 16px; }
 }
 
 /* ---------- Feature comparison (EXTIND vs conventional office) ---------- */

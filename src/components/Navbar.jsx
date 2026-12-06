@@ -24,6 +24,7 @@ const T = {
     community: [
       { label: 'EXTIND Lounge', to: '/vista-lounge' },
       { label: 'Events', to: '/events' },
+      { label: 'Partners', to: '/partners' },
     ],
     links: [
       { label: 'Coworking', to: '/coworking' },
@@ -51,6 +52,7 @@ const T = {
     community: [
       { label: 'EXTIND Lounge', to: '/vista-lounge' },
       { label: 'Evenimente', to: '/events' },
+      { label: 'Parteneri', to: '/partners' },
     ],
     links: [
       { label: 'Coworking', to: '/coworking' },
