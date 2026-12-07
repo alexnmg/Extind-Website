@@ -17,7 +17,6 @@ const T = {
     openCta: 'Get in touch →',
     visit: (site) => `Visit ${site} ↗`,
     newTab: '(opens in a new tab)',
-    calloutLabel: 'Become a partner',
     calloutText:
       'Run an Iași business that would fit the EXTIND community? Let’s talk about a partnership.',
     calloutCta: 'Get in touch',
@@ -33,7 +32,6 @@ const T = {
     openCta: 'Scrie-ne →',
     visit: (site) => `Vizitează ${site} ↗`,
     newTab: '(se deschide într-un tab nou)',
-    calloutLabel: 'Devino partener',
     calloutText:
       'Ai o firmă în Iași care s-ar potrivi comunității EXTIND? Hai să vorbim despre un parteneriat.',
     calloutCta: 'Scrie-ne',
@@ -166,12 +164,12 @@ export default function Partners() {
         </section>
       )}
 
+      {/* An invitation to become a partner: a quiet line, not a banner (the owner, 07.12.2026). */}
       <section className="section partners-section">
-        <div className="callout" data-reveal>
-          <span className="callout__label">{t.calloutLabel}</span>
-          <p className="callout__text">{t.calloutText}</p>
-          <Link className="btn btn--primary" to="/contact" viewTransition>
-            {t.calloutCta}
+        <div className="partners-invite" data-reveal>
+          <p className="partners-invite__text">{t.calloutText}</p>
+          <Link className="partners-invite__link" to="/contact" viewTransition>
+            {t.calloutCta} →
           </Link>
         </div>
       </section>

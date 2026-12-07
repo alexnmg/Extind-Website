@@ -4275,6 +4275,36 @@ textarea.field__input {
    the info pills' hairline border and hover lift, their cream icon disc, the
    Events page's dashed "nothing yet" card for the open slot, and the usual
    eyebrow / title / serif text. */
+/* "Devino partener": a quiet centred line at the end of the page. */
+.partners-invite {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 0 8px;
+  text-align: center;
+}
+
+.partners-invite__text {
+  max-width: 560px;
+  font-family: var(--font-serif);
+  font-size: var(--fs-14);
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.partners-invite__link {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.partners-invite__link:hover {
+  color: var(--accent);
+}
+
 /* The page's introduction reads a little wider than the usual 600px. */
 .partners-intro .section-header__desc {
   max-width: 780px;

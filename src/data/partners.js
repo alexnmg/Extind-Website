@@ -18,8 +18,8 @@ export const partners = [
     site: 'kontto.ro',
     ro: {
       field: 'Contabilitate',
-      eyebrow: 'Partener · Contabilitate',
-      title: 'Kontto, partenerul nostru pentru contabilitate',
+      eyebrow: 'Partener',
+      title: 'Kontto, soluții complete pentru dezvoltarea afacerii tale',
       intro:
         'Pentru contabilitate, fiscalitate și tot ce ține de cifrele afacerii tale, colaborăm cu Kontto: o echipă din Iași de peste 20 de specialiști, cu experți contabili CECCAR.',
       aboutEyebrow: 'Despre Kontto',
@@ -82,8 +82,8 @@ export const partners = [
     },
     en: {
       field: 'Accounting',
-      eyebrow: 'Partner · Accounting',
-      title: 'Kontto, our accounting partner',
+      eyebrow: 'Partner',
+      title: 'Kontto, complete solutions for growing your business',
       intro:
         'For accounting, tax and everything to do with your business’s numbers, we work with Kontto: an Iași team of more than 20 specialists, with CECCAR expert accountants.',
       aboutEyebrow: 'About Kontto',
